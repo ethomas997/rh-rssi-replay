@@ -16,10 +16,11 @@ Useful for trying out EnterAt / ExitAt levels, race formats, and other timer fea
 
 ## Installation
 
-1. Download the plugin's .zip file.
-2. On the RotorHazard **Settings** page, open the **Plugins** panel and click **Upload**.
-3. Select the .zip file and click **Import Plugin**.
-4. Restart the RotorHazard server.
+1. On the RotorHazard **Settings** page, open the **Plugins** panel and click **Browse Community Plugins**.
+2. Find **RSSI Replay** under **Utilities** and click **Install**.
+3. Restart the RotorHazard server.
+
+If the timer has no internet access, download `rh_rssi_replay.zip` from the [latest release](https://github.com/ethomas997/rh-rssi-replay/releases/latest), then use **Upload** in the **Plugins** panel to import it.
 
 ## Usage
 
