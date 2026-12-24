@@ -1,0 +1,12 @@
+{
+    "domain": "rh_rssi_replay",
+    "name": "RSSI Replay",
+    "author": "ethomas997",
+    "author_uri": "https://github.com/ethomas997",
+    "description": "Replays the RSSI recorded in a saved race into mock seats when a race is run",
+    "documentation_uri": "https://github.com/ethomas997/rh-rssi-replay",
+    "license": "MIT",
+    "license_uri": "https://github.com/ethomas997/rh-rssi-replay/blob/main/LICENSE",
+    "version": "1.0.0",
+    "required_rhapi_version": "1.13"
+}

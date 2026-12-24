@@ -1,0 +1,125 @@
+/* RSSI Replay plugin */
+.rssi-replay-file-input {
+	display: none;
+}
+
+.rssi-replay-notice {
+	margin: 0 0 0.5em;
+	font-weight: bold;
+}
+
+#ui-custom-rssi_replay ol.form {
+	max-width: 54em;
+}
+
+#ui-custom-rssi_replay ol.form output.uifield-status {
+	flex: 1 1 0;
+	margin-left: 0.5em;
+	text-align: left;
+}
+
+/* selectors are as wide as their longest option */
+#ui-custom-rssi_replay ol.form select {
+	flex: 0 1 auto;
+	width: auto;
+	margin-right: auto;
+}
+
+/* Status row spans the panel from edge to edge, like the seat table */
+#ui-custom-rssi_replay ol.form.rssi-replay-status-row {
+	max-width: none;
+	margin-bottom: 0.5rem;
+}
+
+@media (min-width: 40em) {
+	#ui-custom-rssi_replay ol.form.rssi-replay-status-row > li {
+		justify-content: flex-start;
+	}
+
+	#ui-custom-rssi_replay ol.form.rssi-replay-status-row .label-block {
+		width: auto;
+		text-align: left;
+		margin-right: 0;
+	}
+}
+
+.rssi-replay-seats {
+	width: auto;
+	margin: 0 auto 0.5em;
+	border-collapse: collapse;
+	font-size: 0.9em;
+}
+
+.rssi-replay-seats th,
+.rssi-replay-seats td {
+	padding: 0.15em 0.75em;
+	text-align: center;
+}
+
+.rssi-replay-list li.rssi-replay-path {
+	cursor: default;
+	word-break: break-all;
+	font-size: 0.85em;
+	opacity: 0.8;
+	padding-top: 0.75em;
+}
+
+.rssi-replay-list li.rssi-replay-path:hover {
+	background: none;
+}
+
+.rssi-replay-dialog-buttons {
+	margin-top: 0.75em;
+	text-align: center;
+}
+
+.rssi-replay-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	max-height: 60vh;
+	overflow-y: auto;
+}
+
+.rssi-replay-list li {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0 1em;
+	padding: 0.3em 0.25em;
+	border-bottom: 1px solid rgba(128, 128, 128, 0.3);
+	cursor: pointer;
+}
+
+.rssi-replay-list li:hover {
+	background: rgba(128, 128, 128, 0.15);
+}
+
+.rssi-replay-list li button {
+	text-align: left;
+	cursor: pointer;
+}
+
+.rssi-replay-list .rssi-replay-dir button::before {
+	content: '\1F4C1\00A0';
+}
+
+.rssi-replay-list .rssi-replay-live button,
+.rssi-replay-list .rssi-replay-browse button,
+.rssi-replay-list .current button {
+	font-weight: bold;
+}
+
+.rssi-replay-meta {
+	font-size: 0.85em;
+	opacity: 0.75;
+}
+
+.rssi-replay-list li.rssi-replay-empty {
+	cursor: default;
+	opacity: 0.75;
+}
+
+.rssi-replay-list li.rssi-replay-empty:hover {
+	background: none;
+}
